@@ -1,0 +1,14 @@
+H:\Back-End\Exam_oop\Exam_oop\bin\Debug\net9.0\Exam_oop.exe
+H:\Back-End\Exam_oop\Exam_oop\bin\Debug\net9.0\Exam_oop.deps.json
+H:\Back-End\Exam_oop\Exam_oop\bin\Debug\net9.0\Exam_oop.runtimeconfig.json
+H:\Back-End\Exam_oop\Exam_oop\bin\Debug\net9.0\Exam_oop.dll
+H:\Back-End\Exam_oop\Exam_oop\bin\Debug\net9.0\Exam_oop.pdb
+H:\Back-End\Exam_oop\Exam_oop\obj\Debug\net9.0\Exam_oop.GeneratedMSBuildEditorConfig.editorconfig
+H:\Back-End\Exam_oop\Exam_oop\obj\Debug\net9.0\Exam_oop.AssemblyInfoInputs.cache
+H:\Back-End\Exam_oop\Exam_oop\obj\Debug\net9.0\Exam_oop.AssemblyInfo.cs
+H:\Back-End\Exam_oop\Exam_oop\obj\Debug\net9.0\Exam_oop.csproj.CoreCompileInputs.cache
+H:\Back-End\Exam_oop\Exam_oop\obj\Debug\net9.0\Exam_oop.dll
+H:\Back-End\Exam_oop\Exam_oop\obj\Debug\net9.0\refint\Exam_oop.dll
+H:\Back-End\Exam_oop\Exam_oop\obj\Debug\net9.0\Exam_oop.pdb
+H:\Back-End\Exam_oop\Exam_oop\obj\Debug\net9.0\Exam_oop.genruntimeconfig.cache
+H:\Back-End\Exam_oop\Exam_oop\obj\Debug\net9.0\ref\Exam_oop.dll
